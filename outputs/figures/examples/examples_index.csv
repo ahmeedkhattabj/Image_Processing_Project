@@ -1,0 +1,11 @@
+example,figure,id,filename,illumination,stratum_n,gain_rank,delta_ssim,ssim_gain_note,mean_blur_luminance,ocr_ground_truth
+1,figures/examples/comparison_01.png,grab3407,grab3407.jpg,low,90,1,0.020325794727210522,largest gain in stratum (rank 1/90),48.73,
+2,figures/examples/comparison_02.png,grab5377,grab5377.jpg,low,90,2,0.018218452110711936,2nd largest gain in stratum (rank 2/90),46.07,苏EAL6600
+3,figures/examples/comparison_03.png,grab3022,grab3022.jpg,low,90,46,0.006899104332474537,median-gain image in stratum (rank 46/90),36.86,
+4,figures/examples/comparison_04.png,grab1049,grab1049.jpg,low,90,89,-0.004511975585769212,2nd largest loss in stratum (rank 89/90),49.21,
+5,figures/examples/comparison_05.png,grab1106,grab1106.jpg,low,90,90,-0.004787224847400462,largest loss in stratum (rank 90/90),47.86,
+6,figures/examples/comparison_06.png,grab4728,grab4728.jpg,normal,90,1,0.02978467864932799,largest gain in stratum (rank 1/90),85.18,
+7,figures/examples/comparison_07.png,grab4745,grab4745.jpg,normal,90,2,0.027379054664692593,2nd largest gain in stratum (rank 2/90),97.25,
+8,figures/examples/comparison_08.png,grab8087,grab8087.jpg,normal,90,46,0.004069251206111901,median-gain image in stratum (rank 46/90),127.58,
+9,figures/examples/comparison_09.png,grab642,grab642.jpg,normal,90,89,-0.007932612715762843,2nd largest loss in stratum (rank 89/90),105.66,
+10,figures/examples/comparison_10.png,grab460,grab460.jpg,normal,90,90,-0.011937499828954978,largest loss in stratum (rank 90/90),120.24,

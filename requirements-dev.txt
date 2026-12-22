@@ -1,0 +1,6 @@
+# Development, tests and deliverable generation (report / presentation)
+-r requirements.txt
+-r requirements-ocr.txt
+pytest>=8.0
+python-pptx>=1.0
+pymupdf>=1.24

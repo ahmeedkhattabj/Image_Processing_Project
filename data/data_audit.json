@@ -1,0 +1,49 @@
+{
+  "source": {
+    "repository": "https://github.com/haoyGONG/LPDGAN",
+    "paper": "https://arxiv.org/abs/2404.13677",
+    "archive_file": "LPBlur.zip (Google Drive)"
+  },
+  "paired_images": 10408,
+  "unpaired_blur_only": 0,
+  "unpaired_sharp_only": 0,
+  "invalid_pairs": 0,
+  "invalid_examples": [],
+  "resolution_counts": {
+    "350x150": 20816
+  },
+  "mode_counts": {
+    "RGB": 20816
+  },
+  "blur_luminance": {
+    "mean": 96.05878733574905,
+    "std": 47.3506836438939,
+    "min": 12.01312380952381,
+    "max": 232.62820952380952,
+    "percentiles": {
+      "1": 20.105423809523806,
+      "5": 28.356770476190476,
+      "10": 36.02649523809524,
+      "25": 55.953114285714285,
+      "50": 90.74646666666666,
+      "75": 133.72186666666667,
+      "90": 163.80564761904762,
+      "95": 177.8323019047619,
+      "99": 197.59574571428573
+    },
+    "low_light_proxy_threshold": 50.0,
+    "low_light_proxy_count": 2118,
+    "low_light_proxy_percent": 20.349730976172175,
+    "counts_at_thresholds": {
+      "40": 1325,
+      "50": 2118,
+      "60": 2906,
+      "70": 3690
+    }
+  },
+  "notes": [
+    "The released archive contains no normal/low-light/rainy labels.",
+    "The released JPEG crops are 350x150 RGB, while the paper reports 224x112 crops and 10,288 pairs; the audit reports what the archive actually contains.",
+    "Low-light is therefore a luminance proxy: mean blurred-image grayscale luminance below the stated threshold."
+  ]
+}

@@ -1,0 +1,17 @@
+# Virtual environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Full LPBlur archive (about 112 MB zipped / ~1 GB extracted) is NOT shipped.
+# Fetch it with scripts/download_data.py; only the selected 600-pair subset is included.
+data/LPBlur/
+data/LPBlur.zip
+data/raw/
+
+# Office / editor temporary files
+~$*
+*.tmp
+*.log.bak

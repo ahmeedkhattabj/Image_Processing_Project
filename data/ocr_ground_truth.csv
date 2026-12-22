@@ -1,0 +1,43 @@
+# Manually verified license-plate transcriptions for OCR readability evaluation
+# Sample: 36 held-out test-split images (19 normal-light + 17 low-light).  Forty candidate images
+# (20 normal + 20 low) were drawn once with numpy seed 2026 from the 180-image test split; LPBlur ships
+# no text labels, so a human transcribed the sharp references, and four visually ambiguous or cropped
+# candidates (grab6989, grab10254, grab8790, grab10583) were discarded before freezing the list.
+# Labels are stored without dots/separators; OCR strings are normalised in the same way before comparison.
+id,filename,split,illumination,label,notes
+grab1226,grab1226.jpg,test,normal,苏U0593H,
+grab1646,grab1646.jpg,test,normal,苏EW72Y6,
+grab2048,grab2048.jpg,test,normal,苏C271A6,
+grab2844,grab2844.jpg,test,normal,苏E06J5U,
+grab3454,grab3454.jpg,test,normal,苏UL8250,
+grab4272,grab4272.jpg,test,normal,苏E7U2A2,
+grab4279,grab4279.jpg,test,normal,沪ABR0032,green new-energy plate (8 characters); province 沪
+grab436,grab436.jpg,test,normal,苏E7M090,
+grab4806,grab4806.jpg,test,normal,苏EE29F6,
+grab6583,grab6583.jpg,test,normal,苏EKZ007,
+grab6683,grab6683.jpg,test,normal,苏ED83786,green new-energy plate (8 characters)
+grab6994,grab6994.jpg,test,normal,苏E9T6V5,
+grab7307,grab7307.jpg,test,normal,苏U835H3,
+grab7479,grab7479.jpg,test,normal,苏U5318Z,
+grab7641,grab7641.jpg,test,normal,苏E82UX8,
+grab7927,grab7927.jpg,test,normal,黑E2FS88,province 黑
+grab8182,grab8182.jpg,test,normal,沪C966EA,province 沪
+grab839,grab839.jpg,test,normal,苏E515LN,
+grab8965,grab8965.jpg,test,normal,苏U219H9,
+grab10136,grab10136.jpg,test,low,苏E1L09T,
+grab10447,grab10447.jpg,test,low,苏EJ360B,
+grab10464,grab10464.jpg,test,low,苏E603LJ,
+grab3001,grab3001.jpg,test,low,苏E8S95F,
+grab3063,grab3063.jpg,test,low,苏EA9449,
+grab3074,grab3074.jpg,test,low,苏E7M90Z,
+grab3252,grab3252.jpg,test,low,苏ED76730,
+grab3259,grab3259.jpg,test,low,苏E3M38Z,
+grab3315,grab3315.jpg,test,low,苏U981FF,
+grab3399,grab3399.jpg,test,low,苏UQQ061,
+grab5377,grab5377.jpg,test,low,苏EAL6600,green new-energy plate (8 characters)
+grab5692,grab5692.jpg,test,low,苏E016F6,
+grab5796,grab5796.jpg,test,low,苏E1H26P,
+grab6085,grab6085.jpg,test,low,苏B82YQ0,
+grab9647,grab9647.jpg,test,low,苏EJE106,
+grab9715,grab9715.jpg,test,low,苏E8RD58,
+grab9850,grab9850.jpg,test,low,苏E923KH,

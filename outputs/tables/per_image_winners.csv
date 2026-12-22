@@ -1,0 +1,21 @@
+metric,method,label,wins,n,win_pct
+ssim,clahe,CLAHE,35,180,19.44
+ssim,clahe_unsharp,CLAHE + Unsharp,30,180,16.67
+ssim,gamma,Gamma correction,2,180,1.11
+ssim,gaussian,Gaussian filtering,63,180,35.0
+ssim,hist_eq,Histogram Eq. (HE),0,180,0.0
+ssim,median,Median filtering,12,180,6.67
+ssim,msr,Multi-scale Retinex,0,180,0.0
+ssim,proposed,Proposed hybrid (GD-USM),43,180,23.89
+ssim,unsharp,Unsharp masking,0,180,0.0
+ssim,wiener,Wiener deconvolution,47,180,26.11
+psnr,clahe,CLAHE,40,180,22.22
+psnr,clahe_unsharp,CLAHE + Unsharp,37,180,20.56
+psnr,gamma,Gamma correction,12,180,6.67
+psnr,gaussian,Gaussian filtering,47,180,26.11
+psnr,hist_eq,Histogram Eq. (HE),0,180,0.0
+psnr,median,Median filtering,28,180,15.56
+psnr,msr,Multi-scale Retinex,8,180,4.44
+psnr,proposed,Proposed hybrid (GD-USM),30,180,16.67
+psnr,unsharp,Unsharp masking,9,180,5.0
+psnr,wiener,Wiener deconvolution,21,180,11.67

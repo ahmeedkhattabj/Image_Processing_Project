@@ -1,0 +1,6 @@
+# Core pipeline (tested with Python 3.14 on Windows; any Python >= 3.10 should work)
+numpy>=2.0
+opencv-python>=4.8
+pillow>=10.0
+matplotlib>=3.8
+pandas>=2.2
